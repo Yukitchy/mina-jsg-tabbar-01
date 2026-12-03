@@ -1,0 +1,168 @@
+{
+ "a1": {
+  "med": {
+   "label": "Medicine",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "med-open": {
+   "label": "Medicine（症状をタップ）",
+   "iphone13": 0,
+   "iphoneSE": 80,
+   "android360": 0
+  },
+  "ph": {
+   "label": "Phrases",
+   "iphone13": 0,
+   "iphoneSE": 109,
+   "android360": 0
+  },
+  "doc": {
+   "label": "Doctor?",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "sos": {
+   "label": "SOS",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "info": {
+   "label": "About",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  }
+ },
+ "a2": {
+  "med": {
+   "label": "Medicine",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "med-open": {
+   "label": "Medicine（症状をタップ）",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "ph": {
+   "label": "Phrases",
+   "iphone13": 0,
+   "iphoneSE": 110,
+   "android360": 0
+  },
+  "doc": {
+   "label": "Doctor?",
+   "iphone13": 0,
+   "iphoneSE": 99,
+   "android360": 0
+  }
+ },
+ "a3": {
+  "med": {
+   "label": "Symptoms",
+   "iphone13": 0,
+   "iphoneSE": 119,
+   "android360": 0
+  },
+  "med-open": {
+   "label": "Symptoms（症状をタップ）",
+   "iphone13": 0,
+   "iphoneSE": 47,
+   "android360": 0
+  },
+  "ph": {
+   "label": "Counter",
+   "iphone13": 0,
+   "iphoneSE": 109,
+   "android360": 0
+  },
+  "doc": {
+   "label": "Doctor?",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "sos": {
+   "label": "119",
+   "iphone13": 0,
+   "iphoneSE": 23,
+   "android360": 0
+  }
+ },
+ "a4": {
+  "med": {
+   "label": "Medicine",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "med-open": {
+   "label": "Medicine（症状をタップ）",
+   "iphone13": 0,
+   "iphoneSE": 90,
+   "android360": 0
+  },
+  "ph": {
+   "label": "Phrases",
+   "iphone13": 0,
+   "iphoneSE": 109,
+   "android360": 0
+  },
+  "sos": {
+   "label": "SOS",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "doc": {
+   "label": "Doctor?",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "info": {
+   "label": "About",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  }
+ },
+ "a5": {
+  "med": {
+   "label": "Shelf",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "med-open": {
+   "label": "Shelf（症状をタップ）",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "ph": {
+   "label": "Phrases",
+   "iphone13": 0,
+   "iphoneSE": 109,
+   "android360": 0
+  },
+  "doc": {
+   "label": "Doctor?",
+   "iphone13": 0,
+   "iphoneSE": 0,
+   "android360": 0
+  },
+  "sos": {
+   "label": "SOS",
+   "iphone13": 0,
+   "iphoneSE": 23,
+   "android360": 0
+  }
+ }
+}
